@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "taco-al-pastor",
+      "description": "Delicious tacos al pastor with pineapple.",
+      "imageUrl": "https://images.unsplash.com/photo-1596995804697-27d11d43652e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0YWNvJTIwcGFzdG9yfGVufDB8fHx8MTc2MjQ1MDA4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "taco pastor"
+    },
+    {
+      "id": "burrito-carne-asada",
+      "description": "Large burrito filled with carne asada, rice, and beans.",
+      "imageUrl": "https://images.unsplash.com/photo-1625683329660-36c13a1e8cad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YnVycml0byUyMHN0ZWFrfGVufDB8fHx8MTc2MjUzMDA3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "burrito steak"
+    },
+    {
+      "id": "quesadilla-cheese",
+      "description": "Cheesy quesadilla with a side of guacamole.",
+      "imageUrl": "https://images.unsplash.com/photo-1751183295754-9cff9577a44e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxxdWVzYWRpbGxhJTIwY2hlZXNlfGVufDB8fHx8MTc2MjUzMDA3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "quesadilla cheese"
+    },
+    {
+      "id": "nachos-supreme",
+      "description": "Nachos topped with cheese, jalapenos, and sour cream.",
+      "imageUrl": "https://images.unsplash.com/photo-1584293485045-3b38c835789c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxuYWNob3MlMjBzdXByZW1lfGVufDB8fHx8MTc2MjUzMDA3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nachos supreme"
+    },
+    {
+      "id": "horchata-drink",
+      "description": "Refreshing traditional horchata.",
+      "imageUrl": "https://images.unsplash.com/photo-1753700280603-044a1ef723a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxob3JjaGF0YSUyMGRyaW5rfGVufDB8fHx8MTc2MjUzMDA3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "horchata drink"
+    },
+    {
+      "id": "guacamole-chips",
+      "description": "Freshly made guacamole with tortilla chips.",
+      "imageUrl": "https://images.unsplash.com/photo-1657047404827-57a16a50a83a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxndWFjYW1vbGUlMjBjaGlwc3xlbnwwfHx8fDE3NjI0MzkwMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "guacamole chips"
+    },
+    {
+      "id": "taco-fish",
+      "description": "Baja style fish tacos with cabbage slaw.",
+      "imageUrl": "https://images.unsplash.com/photo-1604467715878-83e57e8bc129?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXNoJTIwdGFjb3xlbnwwfHx8fDE3NjI0NTAwODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fish taco"
+    },
+    {
+      "id": "jarritos-soda",
+      "description": "Classic Mexican soda in various flavors.",
+      "imageUrl": "https://images.unsplash.com/photo-1632852521784-d85d5b62dd62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtZXhpY2FuJTIwc29kYXxlbnwwfHx8fDE3NjI1MzAwNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mexican soda"
+    }
+  ]
 }
